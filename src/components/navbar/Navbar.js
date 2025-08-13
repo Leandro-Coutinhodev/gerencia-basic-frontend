@@ -1,19 +1,16 @@
-import styles from "./Navbar.module.css"
-import {Link} from 'react-router-dom'
+import React from "react";
+import styles from "./Navbar.module.css";
 
-function Navbar() {
-
-    return (
-        <nav className={styles.navbar}>
-            <div className={styles.logo}>GerProject</div>
-            <ul className={styles.navLinks}>
-                <li><Link to="/">Home</Link></li>
-                <li><Link to="/projetos">Projetos</Link></li>
-                <li><Link to="/empresas">Empresas</Link></li>
-                <li><Link to="/contatos">Contatos</Link></li>
-            </ul>
-        </nav>
-    )
+function Navbar({ onSelectView }) {
+  return (
+    <nav className={styles.navbar}>
+      <h1 className={styles.title}>Painel do Administrador</h1>
+      <div>
+        <button onClick={() => onSelectView("listar")}>Listar Usuários</button>
+        <button onClick={() => onSelectView("cadastrar")}>Cadastrar Usuário</button>
+      </div>
+    </nav>
+  );
 }
 
-export default Navbar
+export default Navbar;

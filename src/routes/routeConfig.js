@@ -1,24 +1,18 @@
 import { Route } from "react-router-dom";
-import MainLayout from "../layouts/MainLayout";
-import Projetos from "../pages/projetos/Projetos";
+import Login from "../pages/login/Login";
 import Home from "../pages/home/Home";
 
 
     const routeConfig = [
         {
             path: '/',
-            element: <MainLayout/>,
-            children: [
-                {
-                    path: '',
-                    element: <Home/>
-                },
-                {
-                    path: '/projetos',
-                    element: <Projetos/>
-                }
-            ]
+            element: <Login/>
+        },
+        {
+            path: '/home',
+            element: <Home/>
         }
+           
     ]
 
 
